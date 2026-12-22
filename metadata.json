@@ -1,0 +1,6 @@
+{
+  "name": "vedansh quizzerr",
+  "description": "Interactive NCERT Class 7 study studio with chapter notes, flashcards, slide decks, 10-question mock tests, animated diagrams, diagram builder, and AI PDF quiz generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
